@@ -296,10 +296,10 @@ app.use((err, req, res, next) => {
 // SERVER
 // ======================================
 
-app.listen(8080, () => {
+app.listen(process.env.PORT || 8080, () => {
 
     console.log(
-        "Server is listening on port 8080"
+        `Server is listening on port ${process.env.PORT || 8080}`
     );
 
 });
